@@ -31,11 +31,11 @@ C++ software engineer with 4+ years building commercial desktop dental CAD and 3
 
 <span class="location"> [Atomica.ai](https://atomica.ai) (360Imaging) - Giza, Egypt </span>
 
-- Built a Qt/QML/C++ desktop CAD app for dental prosthetics and splints **from scratch to production**, and **led its team of 3**
-- Wrote the crown, bridge, and splint design workflows, plus export to milling machines and 3D printers
-- Redesigned request tracking and undo in the C++ engine, fixed the client-server races behind recurring production crashes, and **cut release size by 77%**
-- Added surgical-guide sleeves, abutments, and nerve tracing to a dental implant planning app for CBCT scans
-- Wrote a library editor so product managers could publish dental catalog data to AWS without an app release, and a SQLite-to-C++ code generator
+- Built a Qt/QML/C++ prosthetics/splints CAD desktop app **from scratch to production**; **led a team of 3** and drove releases across product cycles
+- Developed core CAD workflows: crown and bridge design, dental splints, 3D-printable models, mesh editing tools, and milling/3D-printer export
+- Hardened the client-server architecture: redesigned request tracking and undo in the C++ engine, fixed races behind recurring production crashes, and **cut release size by 77%**
+- Delivered clinical features for a dental implant planning app on CBCT scans (surgical-guide sleeves, abutments, nerve tracing)
+- Created internal tools: a library editor that lets product managers publish dental catalog data to AWS without app releases, and a SQLite-to-C++ code generator
 
 ### Military Service <span class="time"> Apr 2022 - May 2023 </span>
 
@@ -45,7 +45,7 @@ C++ software engineer with 4+ years building commercial desktop dental CAD and 3
 
 <span class="location"> Solectra - El Gouna, Egypt </span>
 
-- Maintained an embedded system that reports trips, revenue, and energy from electric-vehicle data; fixed bugs and improved its trip/revenue predictions
+- Maintained an embedded system that analyzes electric-vehicle data to report trips, revenue, and energy; fixed bugs and improved prediction accuracy
 
 ## Education
 
