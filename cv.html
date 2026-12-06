@@ -1,15 +1,27 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Mahmoud Adas - CV</title>
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -20,8 +32,27 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-  </style>
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
   <link rel="stylesheet" href="cv.css" />
 </head>
 <body>
@@ -29,7 +60,7 @@
 <p><span class='subheader'>Software Engineer - Egypt</span></p>
 <span class="info">
 
-<p><img src="icons/mobile.svg" alt="mobile" /> (+20) 1019-42-6003 | <img
+<p><img src="icons/mobile.svg" alt="mobile" /> +20 101 942 6003 | <img
 src="icons/email.svg" alt="email" /> <a
 href="mailto:mahmoud.othman.adas@gmail.com"><span>mahmoud.othman.adas@gmail.com</span></a>
 | <img src="icons/github.svg" alt="github" /> <a
@@ -39,167 +70,113 @@ href="https://www.linkedin.com/in/mahmoud-adas">mahmoud-adas</a></p>
 </span>
 
 <h2 id="about-me">About Me</h2>
-<p>C++ SWE with 4 years building desktop apps in Qt/QML, most recently
-leading the general-CAD team at Atomica.ai. I also wrote some of the
-internal tools. On my own time I write a NES emulator and a flight-sim
-clone.</p>
-<h2 id="education">Education</h2>
-<h3
-id="cairo-university-faculty-of-engineering---egypt---sep-2015---jul-2021-">Cairo
-University, Faculty of Engineering | <span class="location"> Egypt
-</span> <span class="time"> Sep 2015 - Jul 2021 </span></h3>
-<p>B.S. in Computer Engineering</p>
+<p>C++ software engineer with 4+ years building commercial desktop
+dental CAD and 3D imaging software. Experienced with 3D mesh processing,
+rendering, and cross-platform desktop apps.</p>
 <h2 id="tools">Tools</h2>
 <ul>
-<li><strong>C++</strong>, <strong>C</strong>, Go, Python, Java,
-Rust</li>
-<li><strong>Qt/QML</strong>, React, Spring, Android</li>
-<li>SQLite, Docker, Linux</li>
+<li><strong>C++</strong>, <strong>C</strong>, Rust, Python, Go,
+Java</li>
+<li><strong>Qt/QML</strong>, ImGui, React</li>
+<li>CMake, GitHub Actions, Travis CI, Docker, Docker Compose</li>
+<li>SQLite, AWS S3, Google Cloud, Datadog</li>
 </ul>
 <h2 id="experience">Experience</h2>
-<h3 id="c-software-engineer--jun-2021---mar-2022-jun-2023---now-">C++
+<h3
+id="c-software-engineer--jun-2021---mar-2022-jun-2023---dec-2026-">C++
 Software Engineer <span class="time"> Jun 2021 - Mar 2022, Jun 2023 -
-Now </span></h3>
+Dec 2026 </span></h3>
 <p><span class="location"> <a href="https://atomica.ai">Atomica.ai</a>
 (360Imaging) - Giza, Egypt </span></p>
 <ul>
-<li>Led the general-CAD team: set priorities, scheduled features, and
-shipped releases</li>
-<li>Maintained the Qt/QML frontend of the implant-planning and
-teeth-segmentation apps, integrating features from other teams and
-fixing bugs</li>
-<li>Built an ImGui/SQLite Library Editor so product managers could edit
-dental catalog data (implants, abutments, materials) and push it to AWS
-- catalog updates no longer needed an app release</li>
-<li>Wrote ldb2cpp, a SQLite-to-C++ generator for type-safe bindings;
-other internal projects adopted it</li>
-<li>Contributed to mn and ndcore, the shared C++ libraries behind every
-company product</li>
+<li>Built a Qt/QML/C++ prosthetics/splints CAD desktop app <strong>from
+scratch to production</strong>; <strong>led a team of 3</strong> and
+drove releases across product cycles</li>
+<li>Developed core CAD workflows: crown and bridge design, dental
+splints, 3D-printable models, mesh editing tools, and milling/3D-printer
+export</li>
+<li>Hardened the client-server architecture: redesigned request tracking
+and undo in the C++ engine, fixed races behind recurring production
+crashes, and <strong>cut release size by 77%</strong></li>
+<li>Delivered clinical features for a dental implant planning app on
+CBCT scans (surgical-guide sleeves, abutments, nerve tracing)</li>
+<li>Created internal tools: a library editor that lets product managers
+publish dental catalog data to AWS without app releases, and a
+SQLite-to-C++ code generator</li>
 </ul>
+<h3 id="military-service--apr-2022---may-2023-">Military Service
+<span class="time"> Apr 2022 - May 2023 </span></h3>
+<p><span class="location"> Egypt </span></p>
 <h3 id="software-engineering-intern---cert---jul---sep-2020-">Software
 Engineering Intern <span class="links"> · <a
 href="https://github.com/mido3ds/mido3ds.github.io/raw/master/certs/solectra.pdf">Cert</a>
 </span> <span class="time"> Jul - Sep 2020 </span></h3>
 <p><span class="location"> Solectra - El Gouna, Egypt </span></p>
 <ul>
-<li>Maintained an <strong>embedded system</strong> that collects and
-analyses data from electric vehicles to report trips, total revenue, and
-energy</li>
-<li>Fixed bugs in the embedded telemetry system, improved trip/revenue
-prediction accuracy, and added tests</li>
+<li>Maintained an embedded system that analyzes electric-vehicle data to
+report trips, revenue, and energy; fixed bugs and improved prediction
+accuracy</li>
 </ul>
+<h2 id="education">Education</h2>
+<h3 id="bs-in-computer-engineering--sep-2015---jul-2021-">B.S. in
+Computer Engineering <span class="time"> Sep 2015 - Jul 2021
+</span></h3>
+<p><span class="location"> Cairo University, Faculty of Engineering -
+Giza, Egypt </span></p>
 <h2 id="projects">Projects</h2>
-<h3 id="360launcher--jan---mar-2022-">360Launcher <span class="time">
-Jan - Mar 2022 </span></h3>
-<p>Qt/QML/C++ app to install/update/launch main products and integrate
-with them</p>
-<h3 id="dpsx-sync--jun---aug-2021-">DPSX-Sync <span class="time"> Jun -
-Aug 2021 </span></h3>
-<ul>
-<li>Qt/QML/C++ experimental Dropbox-like app to add sync and
-collaboration features</li>
-<li>Uses libgit and Gitea server for versioning and synchronization</li>
-</ul>
 <h3 id="c4ian-graduation-project---repo---feb---jul-2021-">C4IAN
 <em>(Graduation Project)</em> <span class="links"> · <a
-href="https://www.github.com/mido3ds/C4IAN">Repo</a> </span>
+href="https://github.com/mido3ds/C4IAN">Repo</a> </span>
 <span class="time"> Feb - Jul 2021 </span></h3>
 <ul>
-<li>Tactical Mobile ad-hoc network. Supports video/audio streaming and
+<li>Tactical mobile ad-hoc network supporting video/audio streaming and
 messaging</li>
-<li>ZHLS+ZID unicast, ODMRP multicast, and geo-based broadcast</li>
-<li><strong>Golang</strong> router that integrates with the Linux
-network stack</li>
+<li>Custom unicast, multicast, and geo-broadcast routing; Go router
+integrated with the Linux network stack</li>
 </ul>
-<h3 id="openysf---repo---nov-2021---present-">OpenYSF
+<h3 id="openysf---repo---nov-2021---jul-2026-">OpenYSF
 <span class="links"> · <a
-href="https://www.github.com/mido3ds/OpenYSF">Repo</a> </span>
-<span class="time"> Nov 2021 - Present </span></h3>
-<p>A <a href="https://ysflight.org/">ysflight</a> flight simulator
-clone, backward compatible with existing ysflight game assets.</p>
+href="https://github.com/mido3ds/OpenYSF">Repo</a> </span>
+<span class="time"> Nov 2021 - Jul 2026 </span></h3>
+<p>A <a href="https://ysflight.org/">ysflight</a> flight simulator clone
+built to explore game engine architectures; backward compatible with
+ysflight assets</p>
 <h3
 id="apex---backend--frontend--android--testing---jan---mar-2019-">Apex
 <span class="links"> · <a
-href="https://www.github.com/DarkGeekMS/ApeX-Server">Backend</a> · <a
-href="http://www.github.com/DarkGeekMS/ApeX-Web">Frontend</a> · <a
-href="http://www.github.com/DarkGeekMS/ApeX-Mobile">Android</a> · <a
-href="https://www.github.com/DarkGeekMS/apeXTesting">Testing</a> </span>
+href="https://github.com/DarkGeekMS/ApeX-Server">Backend</a> · <a
+href="https://github.com/DarkGeekMS/ApeX-Web">Frontend</a> · <a
+href="https://github.com/DarkGeekMS/ApeX-Mobile">Android</a> · <a
+href="https://github.com/DarkGeekMS/apeXTesting">Testing</a> </span>
 <span class="time"> Jan - Mar 2019 </span></h3>
 <ul>
-<li>Reddit clone, for web and android. Took role of
-<strong>Devops</strong> in team of 18</li>
-<li>Used Travis-CI for CI/CD, <strong>GoogleCloud</strong>,
-<strong>Docker</strong>, DockerCompose, and Datadog for monitoring</li>
+<li>Reddit clone for web and Android; sole DevOps engineer in a team of
+18</li>
+<li>Set up CI/CD with Travis CI, Docker Compose deployments on Google
+Cloud, and Datadog monitoring</li>
 </ul>
-<h3 id="nesemu---repo---2019---present-">NesEmu <span class="links"> ·
-<a href="https://github.com/mido3ds/nesemu">Repo</a> </span>
-<span class="time"> 2019 - Present </span></h3>
-<ul>
-<li>NES emulator in C++: 6502 CPU (full instruction set), PPU, iNES ROM
-loading</li>
-<li>ImGui debugger with memory inspection, live disassembly, and
-tile/palette viewers. Built on SFML.</li>
-</ul>
+<h3 id="nesemu---repo---2019---2024-">NesEmu <span class="links"> · <a
+href="https://github.com/mido3ds/nesemu">Repo</a> </span>
+<span class="time"> 2019 - 2024 </span></h3>
+<p>NES emulator in C++ (6502 CPU, PPU) with an ImGui debugger</p>
 <h3 id="koos---repo--rust-rewrite---jun-2019-">Koos <span class="links">
 · <a href="https://gitlab.com/koos-project/koos">Repo</a> · <a
 href="https://gitlab.com/koos-project/koos/tree/rust-migration/server">Rust
 Rewrite</a> </span> <span class="time"> Jun 2019 </span></h3>
 <ul>
-<li>Decentralized social media app, built on <a
-href="http://fluence.dev/">Fluence</a>. AssemblyScript/Rust for server,
-React for frontend</li>
+<li>Decentralized social media app built on <a
+href="https://fluence.dev/">Fluence</a>; AssemblyScript/Rust server,
+React frontend</li>
 <li><a
 href="https://www.linkedin.com/feed/update/urn:li:activity:6575339127934341120/">Won</a>
 a <a href="https://gitcoin.co/issue/fluencelabs/Bounties/1/3290">Gitcoin
-bounty</a> for the best app that uses Fluence's technology</li>
+bounty</a> for the best app built on Fluence</li>
 </ul>
-<h3 id="match-reservation-system---repo---jan---feb-2021-">Match
-Reservation System <span class="links"> · <a
-href="https://github.com/mido3ds/match-reservation-system">Repo</a>
-</span> <span class="time"> Jan - Feb 2021 </span></h3>
-<p>Web application for Egyptian Premier League for seats reservation.
-Used <strong>MongoDB, Nodejs</strong> and React</p>
-<h3 id="mini-search-engine---repo---feb---mar-2020-">Mini-Search-Engine
-<span class="links"> · <a
-href="https://github.com/mido3ds/mini-search-engine/">Repo</a> </span>
-<span class="time"> Feb - Mar 2020 </span></h3>
-<p>Text and image search with trends detection. Used Java Spring and
-<strong>React</strong></p>
-<h3 id="cartoonization---repo---oct---dec-2019-">Cartoonization
-<span class="links"> · <a
-href="http://github.com/Abdulrahman-Khalid/Cartoonization/">Repo</a>
-</span> <span class="time"> Oct - Dec 2019 </span></h3>
-<ul>
-<li>Snapchat Clone written in Python draws stickers on live recordings
-of faces</li>
-<li>Implemented GUI, rendering stickers, and HOG algorithm</li>
-<li>Used Viola-jones/Hog to detect faces, and multiple <strong>image
-processing</strong> techniques to filter the input</li>
-</ul>
-<h3 id="retrosoccer---repo---jan---mar-2019-">RetroSoccer
-<span class="links"> · <a
-href="https://github.com/mido3ds/retrosoccer">Repo</a> </span>
-<span class="time"> Jan - Mar 2019 </span></h3>
-<p>Multiplayer soccer game entirely in x86 IA32 MASM assembly with chat
-(serial communication)</p>
-<h3 id="simple-pdp--11---repo---oct---dec-2019-">Simple PDP--11
-<span class="links"> · <a
-href="https://github.com/mido3ds/simple-pdp11">Repo</a> </span>
-<span class="time"> Oct - Dec 2019 </span></h3>
-<ul>
-<li>Design and simulation of a CPU architecture similar to
-<em>PDP--11</em> in VHDL and Vunit for test benches</li>
-<li>Designed and implemented automated tests for the CPU</li>
-</ul>
-<h3 id="themistake---repo---jan---mar-2019-">TheMistake
-<span class="links"> · <a
-href="https://www.github.com/Abdulrahman-Khalid/mazeSolver">Repo</a>
-</span> <span class="time"> Jan - Mar 2019 </span></h3>
-<ul>
-<li>Maze solver car using flood fill algorithm on <a
-href="http://www.ti.com/tool/EK-TM4C123GXL">TIVA-C μc</a>/Arduino-Uno
-with ultrasonic and IR sensors</li>
-<li>Implemented maze-solving and tested it</li>
-</ul>
+<h3 id="other-university-projects--2019---2021-">Other University
+Projects <span class="time"> 2019 - 2021 </span></h3>
+<p>Seat reservation web app (Node.js, MongoDB, React), search engine
+(Java Spring, React), face-filter app (Python, image processing),
+multiplayer game in x86 assembly, PDP-11-like CPU in VHDL, and a
+maze-solving robot car (TIVA-C)</p>
 </body>
 </html>
